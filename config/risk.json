@@ -1,0 +1,15 @@
+{
+  "max_allocation_sol": 0.5,
+  "max_trade_sol": 0.02,
+  "min_sol_reserve": 0.05,
+  "max_daily_loss_sol": 0.05,
+  "live_trading_enabled": false,
+  "token_launch_enabled": false,
+  "initial_bankroll_usd": 8.0,
+  "zero_balance_usd": 0.0,
+  "survival_reserve_usd": 1.0,
+  "stop_new_trades_below_reserve": true,
+  "terminal_shutdown_at_zero": true,
+  "min_liquidity_usd_for_research": 5000,
+  "scanner_max_tokens": 25
+}
